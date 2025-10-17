@@ -1,0 +1,287 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans bg-white text-gray-800;
+}
+
+.hero-section {
+  position: relative;
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f1e5ff 100%);
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .hero-section {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.hero-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .hero-container {
+    flex-direction: row;
+  }
+}
+
+.hero-text {
+  width: 100%;
+  z-index: 10;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero-text {
+    width: 50%;
+    text-align: left;
+  }
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #4c1d95;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 640px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: #a48ab7;
+  margin-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 640px) {
+  .hero-description {
+    text-align: left;
+  }
+}
+
+.btn-primary {
+  background-color: #5b3886;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #6d28d9;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #7442b1;
+  border: 1px solid #5b3886;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #f3e8ff;
+}
+.hero-image img {
+  transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.35);
+}
+
+@media (min-width: 768px) {
+  .hero-image {
+    width: 50%;
+  }
+}
+
+.logo-strip {
+    background-color: #5b3886;
+    padding: 1rem 0;
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.logo-container {
+    display: flex;
+}
+
+.product-card {
+    background-color: #7442b1; 
+    border-radius: 0.75rem;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.product-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #6d28d9;
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-top-left-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+    font-weight: 600;
+}
+
+.product-name {
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.product-details {
+    color: #f3e8ff;
+    font-size: 0.75rem;
+}
+
+.how-it-works-section {
+    padding: 4rem 1rem;
+    text-align: center;
+    background-color: white;
+}
+
+.step-circle {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background-color: #7442b1;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    margin: 0 auto 0.5rem;
+}
+
+.step-text {
+    font-weight: 600;
+    color: #5b3886;
+    margin-bottom: 0.25rem;
+}
+
+.step-description {
+    color: #677487;
+    font-size: 0.875rem;
+}
+
+/* ====== SECCIÓN CÓMO FUNCIONA UN GO ====== */
+.section-how-it-works {
+  @apply py-16 px-4 sm:px-8 bg-white;
+}
+
+.section-how-it-works .container {
+  @apply max-w-4xl mx-auto;
+}
+
+.section-title {
+  @apply text-3xl font-bold text-center text-purple mb-12;
+}
+
+.steps-list {
+  @apply flex flex-col md:flex-row justify-center items-center md:items-start;
+}
+
+.step-item {
+  @apply flex-1 text-center max-w-[200px] mx-auto mb-10 md:mb-0;
+}
+
+.step-number {
+  @apply w-10 h-10 rounded-full bg-purple text-white font-extrabold flex items-center justify-center mx-auto mb-4 shadow-md;
+}
+
+.step-title {
+  @apply font-bold text-lg text-gray-900 mb-2 uppercase;
+}
+
+.step-description {
+  @apply text-gray-600 text-sm;
+}
+
+.step-divider {
+  @apply hidden md:flex w-16 items-center justify-center h-full pt-4;
+}
+
+.divider-line {
+  @apply w-full h-px bg-gray-300;
+}
+
+.lotes-section {
+  background: linear-gradient(180deg, #512b81 0%, #7442b1 100%);
+  padding-bottom: 6rem;
+}
+
+.lotes-section h2 {
+  letter-spacing: 1px;
+}
+
+.product-card {
+  background-color: #7442b1;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 8px -1px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: #a374e7;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.product-card img {
+  border-radius: 0.5rem;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.truncate-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

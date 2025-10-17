@@ -1,0 +1,27 @@
+{
+  "name": "house-of-lotes",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vueuse/head": "^2.0.0",
+    "vue-router": "^4.6.2"
+  },
+  "devDependencies": {
+    "@vue/test-utils": "^2.4.6",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.37.0",
+    "jsdom": "^27.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^3.4.4",
+    "vite-plugin-sitemap": "^0.8.2",
+    "vitest": "^3.2.4"
+  }
+}
